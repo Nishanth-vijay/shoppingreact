@@ -1,11 +1,11 @@
 import Com from "./Com";
-import './app.css'
+import './App.css'
 
-export default function Appp(){
-    return(
-<>
-<Com/>
-</>
+export default function Appp() {
+    return (
+        <>
+            <Com />
+        </>
 
     )
 }
@@ -13,7 +13,7 @@ export default function Appp(){
 
 
 
-//  {   
+//  {
 //     data.map((item) => (
 //           <tr key={item.id}>
 //             <td>{item.id}</td>
