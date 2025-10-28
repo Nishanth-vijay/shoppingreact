@@ -1,0 +1,19 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+
+thead {
+  background-color: #f0f0f0;
+  position: sticky;
+  top: 0; /* keeps header visible on scroll */
+}
+img{
+    width: 70%;
+}
